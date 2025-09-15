@@ -1,0 +1,70 @@
+.allcard {
+  display: flex;
+  text-align: center;
+  margin-left: 280px;
+}
+
+#header {
+    background-color: #ffd8ea;
+    padding: 10px 30px;
+    
+}
+
+.logo {
+    border-radius: 25px;
+}
+
+#header nav a {
+    color: #8f8376;
+    text-align: center;
+    
+}
+
+#header nav {
+    text-align: center;
+}
+
+
+.onecard {
+  background-color: #ffd8ea;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 25px;
+}
+
+.twocard {
+  background-color: #ffd8ea;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 25px;
+}
+
+.threecard {
+  background-color: #ffd8ea;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 25px;
+}
+
+.oneimg {
+  width: 250px;
+  height: 250px;
+}
+
+.twoimg {
+  width: 250px;
+  height: 250px;
+}
+
+.threeimg {
+  width: 250px;
+  height: 250px;
+}
+
+h1 {
+  color: #8f8376;
+}
+
+h2 {
+  color: #8f8376;
+}
